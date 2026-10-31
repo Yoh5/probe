@@ -241,7 +241,7 @@ hackathon, and they are named here rather than left to be discovered:
 
 That is 261 of about 3,000 lines. Everything else — the voice loop, the two
 AssemblyAI connections, the turn-taking, `assess.py`, `interview.py`, `invites.py`,
-`report.py`, the server, both pages and 128 tests — was written for this hackathon.
+`report.py`, the server, both pages and 178 tests — was written for this hackathon.
 
 Unscripted was submitted to a different hackathon. Probe is not a resubmission of
 it: Unscripted asks a fixed list of questions and reports afterwards whether the
