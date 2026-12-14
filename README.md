@@ -1,4 +1,22 @@
-# Probe
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="probe" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>A one-way video interview that asks one question, then builds every next one from what the candidate just said.</b></p>
+
+<p align="center">
+  <img alt="speech: AssemblyAI Voice Agent API" src="https://img.shields.io/badge/speech-AssemblyAI%20Voice%20Agent%20API-be185d?style=for-the-badge&labelColor=1f2328">
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3a4048?style=for-the-badge&labelColor=1f2328"></a>
+</p>
+
+<p align="center">
+  <a href="#what-it-actually-does">What it does</a> •
+  <a href="#how-steady-a-verdict-is">How steady a verdict is</a> •
+  <a href="#running-it">Running it</a>
+</p>
 
 **The one-way video interview asks everyone the same questions. Probe asks one.**
 

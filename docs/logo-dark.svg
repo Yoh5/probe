@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 407 170" width="407" height="170" role="img" aria-label="probe">
+  <title>probe</title>
+  <text x="19.0" y="113.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="66" font-weight="900" fill="#f472b6" textLength="192.3" lengthAdjust="spacingAndGlyphs">probe</text>
+  <text x="14.0" y="108.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="66" font-weight="900" fill="#0d1117" textLength="192.3" lengthAdjust="spacingAndGlyphs" stroke="#f2f2ee" stroke-width="2.6" stroke-linejoin="round">probe</text>
+  <g transform="translate(241.3 0.0) scale(1)"><rect x="44" y="18" width="40" height="76" rx="20" fill="#f2f2ee"/><path d="M30 76 a34 34 0 0 0 68 0" fill="none" stroke="#f2f2ee" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 110 v26 M46 140 h36" stroke="#f2f2ee" stroke-width="8" stroke-linecap="round"/>
+  <path d="M104 96 h38 a10 10 0 0 1 10 10 v26 a10 10 0 0 1 -10 10 h-22 l-12 12 v-12 h-4 a10 10 0 0 1 -10 -10 v-26 a10 10 0 0 1 10 -10 z" fill="#f472b6"/>
+  <text x="124" y="132" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#0d1117">?</text></g>
+</svg>
